@@ -1,0 +1,12 @@
+
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keep downloaded datasets out of GitHub
+dataset/
+
+# Keep trained models locally unless intentionally publishing them
+models/*.keras

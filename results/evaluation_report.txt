@@ -1,0 +1,20 @@
+LANDMARKVISION AI - MODEL EVALUATION
+
+Test Accuracy: 94.44%
+Test Loss: 0.2957
+
+                               precision    recall  f1-score   support
+
+  Botanical_Garden_Jevremovac       0.94      0.94      0.94        18
+  Museum_of_Folk_Architecture       0.95      1.00      0.97        18
+University_of_Chicago_Library       0.94      0.89      0.91        18
+
+                     accuracy                           0.94        54
+                    macro avg       0.94      0.94      0.94        54
+                 weighted avg       0.94      0.94      0.94        54
+
+
+Confusion Matrix:
+[[17  0  1]
+ [ 0 18  0]
+ [ 1  1 16]]
